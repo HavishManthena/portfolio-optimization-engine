@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "portfolio-optimization-engine",
+  "module": "allocation",
+  "version": "0.1.0",
+  "purpose": "Stress-test portfolio construction methods when expected returns and covariance are uncertain.",
+  "capabilities": [
+    "Long-only minimum variance and target-return optimization",
+    "Position caps and efficient frontier",
+    "Diagonal-target covariance shrinkage",
+    "Risk budgeting and contribution decomposition",
+    "Black\u2013Litterman posterior views",
+    "Scenario-based minimum CVaR linear program"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": "date, asset columns with decimal simple returns",
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}

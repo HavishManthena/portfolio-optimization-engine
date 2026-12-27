@@ -1,0 +1,13 @@
+unittest.case.FunctionTestCase (test_bl_view) ... ok
+unittest.case.FunctionTestCase (test_cap_and_target) ... ok
+unittest.case.FunctionTestCase (test_cvar) ... ok
+unittest.case.FunctionTestCase (test_diagonal_minimum) ... ok
+unittest.case.FunctionTestCase (test_equal_risk) ... ok
+unittest.case.FunctionTestCase (test_frontier) ... ok
+unittest.case.FunctionTestCase (test_infeasible) ... ok
+unittest.case.FunctionTestCase (test_shrink_diagonal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+OK
