@@ -15,6 +15,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Black–Litterman posterior views
 - Scenario-based minimum CVaR linear program
 
+## Experiment snapshot
+
+![Constrained efficient frontier](results/figure.png)
+
+Long-only variance-minimizing portfolios for fixed expected-return floors using hypothetical annual means and covariance.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
